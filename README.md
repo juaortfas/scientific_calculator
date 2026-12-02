@@ -1,35 +1,38 @@
-# Calculadora Científica
+# Scientific Calculator with Graphical Interface
 
-Calculadora científica con interfaz gráfica, ideal para estudiantes que olvidaron su calculadora en casa.
+A scientific calculator with a graphical user interface, ideally suited to students who have forgotten their calculator at home.
 
-<!-- Tenéis una captura de pantalla en calculadora.JPG -->
+https://main/calculadora.jpg <!-- Here you will see the graphical result -->
+<!-- A screenshot is available in calculadora.JPG -->
 
-## Motivación
+## Motivation
 
-Este proyecto nace con dos objetivos:
-1. **Practicar Python** (POO, event-driven programming, GUI)
-2. **Crear algo útil** que la comunidad pueda mejorar
+This project was conceived with two objectives:
 
-**¡Toda contribución es bienvenida!**
+1. ** To practise Python (OOP, event-driven programming, GUI)
 
-## Características
+2. ** To create something useful that the community can improve
 
--  Operaciones básicas (+, -, *, /, ^)
--  Trigonometría (sin, cos, tan, asin, acos, atan)
--  Cambio entre radianes y grados
--  Logaritmos (log base 10, ln natural)
--  Exponenciales (eˣ, 10ˣ)
--  Constantes (π, e)
--  Historial de cálculos (últimos 50 resultados)
--  Atajos de teclado (Enter, Backspace, Escape)
+All contributions are welcome!
 
-## Instalación y uso
+## Features
+
+Basic operations (+, -, *, /, ^)
+Trigonometry (sin, cos, tan, asin, acos, atan)
+Switching between radians and degrees
+Logarithms (log base 10, natural ln)
+Exponentials (eˣ, 10ˣ)
+Constants (π, e)
+Calculation history (last 50 results)
+Keyboard shortcuts (Enter, Backspace, Escape)
+
+## Installation and Usage
 
 ```bash
-# Requisito: Python 3.14.0 instalado
+# Requirement: Python 3.14.0 installed
 
-# Descargar el código
-wget [https://raw.githubusercontent.com/juaortfas/calculadora_cientifica/main/calculadora_cientifica.py](https://github.com/juaortfas/calculado_cientifica.git)
+# Download this code:
+wget [https://raw.githubusercontent.com/juaortfas/scientific_calculator/main/scientific_calculator.py](https://github.com/juaortfas/scientific_calculator.git)
 
 # Ejecutar
 python calculadora_cientifica.py
