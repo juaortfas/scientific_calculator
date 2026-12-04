@@ -26,6 +26,9 @@ Constants (π, e)
 Calculation history (last 50 results)
 Keyboard shortcuts (Enter, Backspace, Escape)
 
+## DOI
+DOI 10.5281/zenodo.24804297
+
 ## Installation and Usage
 
 ```bash
